@@ -1,12 +1,14 @@
 #EXTM3U
 # Playlist snapshot from the public catalogs configured in TizenApp.
-# Generated: 2026-12-15T01:54:25.857Z
+# Generated: 2026-12-16T02:23:13.416Z
 # Includes Spanish-speaking countries and Latin America; geo-blocked and unresolved template links are omitted.
 # Main entry per channel comes first. Alternative links are listed under "Respaldos manuales" for manual testing.
 # Attribution: https://github.com/iptv-org/iptv | https://github.com/iptv-org/api | https://github.com/LaQuay/TDTChannels
 # Also reads: https://github.com/Llorchico/LG and https://llorchico.github.io/Runtime/runtime.m3u
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-logo="" group-title="Películas",[AR] Alterna TV
 https://tv.alterna.ar/live.m3u8
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="" group-title="Películas",[AR] Cine.Ar
+http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar" tvg-logo="" group-title="Películas",[AR] Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar" tvg-logo="" group-title="Películas",[AR] Film & Arts
@@ -478,6 +480,8 @@ http://181.78.8.199:8000/play/a0fo/index.m3u8
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="" group-title="Noticias",[VE] Telesur English
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericaSports.ar" tvg-logo="" group-title="Deportes",[AR] America Sports
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar" tvg-logo="" group-title="Deportes",[AR] Canal Showsport
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 tvg-id="DeporTV.ar" tvg-logo="" group-title="Deportes",[AR] DeporTV
@@ -1946,7 +1950,7 @@ https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 #EXTINF:-1 tvg-id="Telecinco.ar" tvg-logo="" group-title="General",[AR] TeleCinco Trelew
 https://videohd.live:19360/8016/8016.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="" group-title="General",[AR] Telefe
-http://45.173.231.22:8000/play/a053/index.m3u8
+http://181.224.255.210:8001/play/a0q5
 #EXTINF:-1 tvg-id="TelefeBuenosAires.ar" tvg-logo="" group-title="General",[AR] Telefe Buenos Aires
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="General",[AR] Telefe Internacional
@@ -4323,6 +4327,8 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/tvperunoticias.stream/playlist.m3u8
 https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8
 #EXTINF:-1 tvg-id="TelenewsTV.do" tvg-logo="" group-title="Respaldos manuales",[DO] Telenews TV [respaldo 2]
 https://hilandofinotv.essastream.com:3480/live/telenewscanallive.m3u8
+#EXTINF:-1 tvg-id="ANTV.ve" tvg-logo="" group-title="Respaldos manuales",[VE] ANTV [respaldo 2]
+https://cdnbarinas.tvzamora.com/antv/index.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="" group-title="Respaldos manuales",[VE] Telesur English [respaldo 2]
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="" group-title="Respaldos manuales",[VE] Telesur English [respaldo 3]
@@ -4716,8 +4722,6 @@ https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="" group-title="Respaldos manuales",[MX] Sony Channel [respaldo 2]
 https://streaming.onnethn.com/SONY_HD/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Telefe [respaldo 2]
-http://181.224.255.210:8001/play/a0q5
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Telefe [respaldo 3]
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Telefe Internacional [respaldo 2]
 http://190.108.83.69:8000/play/a08l/index.m3u8
@@ -4725,6 +4729,8 @@ http://190.108.83.69:8000/play/a08l/index.m3u8
 http://www.coninfo.net:1935/previsoratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="VTV.ar" tvg-logo="" group-title="Respaldos manuales",[HN] VerTV (VTV) [respaldo 2]
 https://d3q93l5bumjyoq.cloudfront.net/index.m3u8
+#EXTINF:-1 tvg-id="Volver.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Volver [respaldo 2]
+http://200.50.155.180:8010/play/a0h0l/index.m3u8
 #EXTINF:-1 tvg-id="AbyaYalaTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Abya Yala TV [respaldo 2]
 http://190.181.61.93:8000/play/a00m/index.m3u8
 #EXTINF:-1 tvg-id="AsiesmiPuebloTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Asi es mi Pueblo TV [respaldo 2]
@@ -4738,8 +4744,10 @@ http://190.181.61.93:8000/play/a00u/index.m3u8
 #EXTINF:-1 tvg-id="BoliviaTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Bolivia TV [respaldo 3]
 https://hls.tvabierta.net/hls/boliviatv.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Bolivision [respaldo 2]
-http://15.204.246.24:8080/BolivisionHD/index.m3u8
+http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Bolivision [respaldo 3]
+http://15.204.246.24:8080/BolivisionHD/index.m3u8
+#EXTINF:-1 tvg-id="Bolivision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Bolivision [respaldo 4]
 https://d135ohnuotzzyo.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="CadenaA.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Cadena A [respaldo 2]
 http://15.204.246.24:8080/CadenaAHD/index.m3u8
@@ -5112,6 +5120,8 @@ http://38.134.250.110:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 8]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 9]
+http://200.50.155.180:8010/play/TELEANTIOQUIA/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="Respaldos manuales",[CO] Telecafe (Colombia) (1080p) [respaldo 2]
 http://181.78.16.156:18000/play/a0dt
 #EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="Respaldos manuales",[CO] Telecafe (Colombia) (1080p) [respaldo 3]
@@ -5453,6 +5463,8 @@ https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="" group-title="Respaldos manuales",[PE] America Television [respaldo 3]
 http://38.250.174.39:8199/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="" group-title="Respaldos manuales",[PE] America Television [respaldo 4]
+http://200.50.155.180:8010/play/PERU01/index.m3u8
 #EXTINF:-1 tvg-id="Antena1.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Antena 1 [respaldo 2]
 https://live-evg8.tv360.bitel.com.pe/bitel/aunoSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenaSUR.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Antena SUR [respaldo 2]
