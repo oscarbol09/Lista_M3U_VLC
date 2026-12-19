@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist snapshot from the public catalogs configured in TizenApp.
-# Generated: 2026-12-18T12:52:17.318Z
+# Generated: 2026-12-19T12:17:51.149Z
 # Includes Spanish-speaking countries and Latin America; geo-blocked and unresolved template links are omitted.
 # Main entry per channel comes first. Alternative links are listed under "Respaldos manuales" for manual testing.
 # Attribution: https://github.com/iptv-org/iptv | https://github.com/iptv-org/api | https://github.com/LaQuay/TDTChannels
@@ -15,8 +15,6 @@ https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 #EXTINF:-1 tvg-id="Primired.ar" tvg-logo="" group-title="Películas",[AR] Primired
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="" group-title="Películas",[AR] Sony Channel
-http://138.121.15.230:9002/SONY/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl" tvg-logo="" group-title="Películas",[CL] Star Channel
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Películas",[CO] AXN Latin America Andes (1080p)
@@ -31,18 +29,20 @@ https://video.ejeserver.com/live/mcitelevision.m3u8
 http://190.60.41.52:25000/play/a052/index.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Películas",[CO] Space (1080p)
 http://45.171.64.30:6060/play/a04n/index.m3u8
-#EXTINF:-1 tvg-id="StarChannel.co@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Películas",[CO] Star Channel (Colombia) (1080p)
-http://190.61.47.54:8000/play/a035/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Películas",[CO] Studio Universal Latin America Colombia (1080p)
 http://45.171.64.30:2000/play/a04o/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Películas",[CO] Warner Channel Colombia (1080p)
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="Atrescine.es" tvg-logo="" group-title="Películas",[ES] Atrescine
 http://138.59.177.78:9999/play/a0fv/index.m3u8
+#EXTINF:-1 tvg-id="AXN.es" tvg-logo="" group-title="Películas",[ES] AXN
+http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 #EXTINF:-1 tvg-id="AXNCEE.es" tvg-logo="" group-title="Películas",[ES] AXN CEE Bulgary
 http://85.11.144.9:4222/AXN
 #EXTINF:-1 tvg-id="BOM.TV" tvg-logo="https://pbs.twimg.com/profile_images/2132459019826601984/PFGgrKY6_200x200.png" group-title="Películas",[ES] BOM Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:-1 tvg-id="CanalHollywood.es" tvg-logo="" group-title="Películas",[ES] Canal Hollywood
+http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.es" tvg-logo="" group-title="Películas",[ES] MyTime movie network Spain
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RakutenTVActionMovies.es" tvg-logo="" group-title="Películas",[ES] Rakuten TV Action Movies Austria
@@ -57,6 +57,8 @@ https://9fa8baba055e4a52b0a8d1ae7d78bed8.mediatailor.us-east-1.amazonaws.com/v1/
 https://ztnr.rtve.es/ztnr/6909845.m3u8
 #EXTINF:-1 tvg-id="Squirrel.TV" tvg-logo="https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg" group-title="Películas",[ES] Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="TCM.es" tvg-logo="" group-title="Películas",[ES] TCM
+http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="CineFriki.es" tvg-logo="" group-title="Películas",[ES] Zylo Cine Friki
 https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
 #EXTINF:-1 tvg-id="CineWestern.es" tvg-logo="" group-title="Películas",[ES] Zylo Cine Western
@@ -125,10 +127,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6132&
 http://200.115.120.1:8000/play/ca020/index.m3u8
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx" tvg-logo="" group-title="Series",[MX] Tlnovelas Latin America
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-id="TlnovelasMexico.mx" tvg-logo="" group-title="Series",[MX] Tlnovelas Mexico
-http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-logo="" group-title="Series",[PE] Latina Clasicos
-http://45.171.108.253:8888/LATINA/index.m3u8
+https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Pakapaka.ar" tvg-logo="" group-title="Anime / Animaciones",[AR] Pakapaka
 http://138.59.227.20:8000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar" tvg-logo="" group-title="Anime / Animaciones",[AR] Plim Plim
@@ -140,7 +140,7 @@ http://45.173.12.70:8000/play/a0fj
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Colombia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Anime / Animaciones",[CO] Discovery Kids Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a003/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Anime / Animaciones",[CO] Disney Channel Latin America (1080p)
-http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
+http://45.185.163.75:8000/play/a02j/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Anime / Animaciones",[CO] Disney Channel Latin America Center (1080p)
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@PanregionalHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Anime / Animaciones",[CO] Disney Channel Latin America Panregional HD (1080p)
@@ -179,6 +179,8 @@ http://168.228.44.241:9999/play/a04j/index.m3u8
 https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
 #EXTINF:-1 tvg-id="LogosTVKids.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Logos TV Kids
 https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Nickelodeon HD
+http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="Spain:Pequeradio TV:https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8" tvg-logo="https://graph.facebook.com/Pequeradio/picture?width=200&height=200" group-title="Anime / Animaciones",[ES] Pequeradio TV
 https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
 #EXTINF:-1 tvg-id="Spain:TVG Cativ@s:https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8" tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" group-title="Anime / Animaciones",[ES] TVG Cativ@s
@@ -229,8 +231,6 @@ https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
 #EXTINF:-1 tvg-id="QuanticaTV.ar" tvg-logo="" group-title="Noticias",[AR] Quantica TV
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
-#EXTINF:-1 tvg-id="TN.ar" tvg-logo="" group-title="Noticias",[AR] TN
-http://158.172.155.130:8000/play/a0dp/index.m3u8
 #EXTINF:-1 tvg-id="CEACOMTV.bo" tvg-logo="" group-title="Noticias",[BO] CEACOM TV
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="UMSATVULP.bo" tvg-logo="" group-title="Noticias",[BO] UMSA TVU LP
@@ -476,8 +476,8 @@ https://soportedvb.click:3017/live/linierostvlive.m3u8
 https://edge.essastream.com/noticias16/playlist.m3u8
 #EXTINF:-1 tvg-id="RDN.do" tvg-logo="" group-title="Noticias",[DO] RDN
 https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="RNN.do" tvg-logo="" group-title="Noticias",[DO] RNN
-https://live.obitv.com.do/canal27.m3u8
+#EXTINF:-1 tvg-id="RNN.do" tvg-logo="" group-title="Noticias",[DO] RNN DOS
+https://live.obitv.com.do/canal67.m3u8
 #EXTINF:-1 tvg-id="TelenewsTV.do" tvg-logo="" group-title="Noticias",[DO] Telenews TV
 https://stream1.28tv.online/TeleNewsCanal40/index.m3u8
 #EXTINF:-1 tvg-id="TelevisiondelEste.do" tvg-logo="" group-title="Noticias",[DO] Television del Este
@@ -494,10 +494,8 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 http://200.50.155.180:8010/play/a0h0d/index.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar" tvg-logo="" group-title="Deportes",[AR] Canal Showsport
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
-#EXTINF:-1 tvg-id="DeporTV.ar" tvg-logo="" group-title="Deportes",[AR] DeporTV
-http://158.172.155.130:8000/play/a09y/index.m3u8
 #EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="" group-title="Deportes",[AR] ESPN Premium HD
-http://158.172.155.130:8000/play/a0ao/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="" group-title="Deportes",[AR] Fox Sports HD
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="" group-title="Deportes",[AR] TyC Sports
@@ -522,8 +520,6 @@ http://181.78.79.131:8000/play/a0q9
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 #EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",[CO] DSports (1080p)
 http://38.187.7.252:8000/play/a03d/index.m3u8
-#EXTINF:-1 tvg-id="DSports2.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="Deportes",[CO] DSports 2
-http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",[CO] ESPN 2 Latin America Colombia (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Deportes",[CO] ESPN 3 Latin America (1080p)
@@ -617,8 +613,6 @@ https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 http://181.78.8.199:8000/play/a0fr/index.m3u8
 #EXTINF:-1 tvg-id="SportsMaxNews.ve" tvg-logo="" group-title="Deportes",[VE] SportsMax News
 http://181.79.86.130:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-id="AllegroHD.ar" tvg-logo="" group-title="Música",[AR] Allegro HD
-http://158.172.155.130:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar" tvg-logo="" group-title="Música",[AR] Azahares Radio Multimedia
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="BeatsRadio.ar" tvg-logo="" group-title="Música",[AR] Beats Radio
@@ -635,8 +629,6 @@ https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerMaxRadioTV.ar" tvg-logo="" group-title="Música",[AR] Power Max Radio TV
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
-#EXTINF:-1 tvg-id="QuieroMusicaenmiIdioma.ar" tvg-logo="" group-title="Música",[AR] Quiero Musica en mi Idioma
-http://158.172.155.130:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="RadioConexionWebTV.ar" tvg-logo="" group-title="Música",[AR] Radio Conexion Web TV
 https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
 #EXTINF:-1 tvg-id="RadioRealpolitik.ar" tvg-logo="" group-title="Música",[AR] Radio Realpolitik
@@ -731,8 +723,8 @@ http://15.204.246.24:8080/MTVHD/index.m3u8
 https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8
 #EXTINF:-1 tvg-id="ParrandaVallenata.co@SD" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="Música",[CO] Parranda Vallenata (720p)
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
-#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co@SD" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Música",[CO] Radio La Kalle 96.9 FM Bogota (1080p)
-http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
+#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co@SD" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Música",[CO] Radio La Kalle 96.9 FM Bogota (720p)
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:-1 tvg-id="RadiolaTV.co@SD" tvg-logo="https://i.imgur.com/3AXjotA.jpg" group-title="Música",[CO] Radiola TV (1080p)
 http://158.172.217.18:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="Radionica.co@SD" tvg-logo="https://i.imgur.com/fMThEZ2.png" group-title="Música",[CO] Radionica (720p)
@@ -961,6 +953,8 @@ https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
 https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
 #EXTINF:-1 tvg-id="MakaoTV.do" tvg-logo="" group-title="Música",[DO] Makao TV
 https://live.obslivestream.com/makaomux/index.m3u8
+#EXTINF:-1 tvg-id="MontonesTV.do" tvg-logo="" group-title="Música",[DO] Montones TV
+https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8
 #EXTINF:-1 tvg-id="SiembraTV.do" tvg-logo="" group-title="Música",[DO] Siembra TV
 https://streamunoapp.com:3809/live/siembratvlive.m3u8
 #EXTINF:-1 tvg-id="TarimaTV.do" tvg-logo="" group-title="Música",[DO] Tarima TV
@@ -1053,10 +1047,10 @@ http://38.250.174.39:8199/play/a03f/index.m3u8
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-id="RaizalTV.co@SD" tvg-logo="https://i.imgur.com/qWNSxq8.png" group-title="Documentales",[CO] Raizal TV (1080p)
 http://190.60.41.52:25000/play/a03f/index.m3u8
-#EXTINF:-1 tvg-id="TeleAmiga.co@SD" tvg-logo="https://i.imgur.com/gBZFZNv.png" group-title="Documentales",[CO] Tele Amiga (720p)
-http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8
+#EXTINF:-1 tvg-id="TeleAmiga.co@SD" tvg-logo="https://i.imgur.com/gBZFZNv.png" group-title="Documentales",[CO] Tele Amiga (480p) [Not 24/7]
+https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-logo="https://i.imgur.com/9nzY7Ch.png" group-title="Documentales",[CO] TVAgro (1080p)
-http://190.61.47.54:8000/play/a01k/index.m3u8
+http://186.33.57.100:8000/play/a1t8/index.m3u8
 #EXTINF:-1 tvg-id="UMCTV.co@SD" tvg-logo="https://i.imgur.com/YQUK4wO.png" group-title="Documentales",[CO] UMC TV (720p)
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 #EXTINF:-1 tvg-id="Zoom.co@SD" tvg-logo="https://i.imgur.com/euy5zp6.png" group-title="Documentales",[CO] Zoom (Colombia) (1080p)
@@ -1169,6 +1163,8 @@ https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8
 https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Teletur.do" tvg-logo="" group-title="Documentales",[DO] Teletur
 https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TurismoRDTV.do" tvg-logo="" group-title="Documentales",[DO] Turismo RDTV
+https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="UCL.uy" tvg-logo="" group-title="Documentales",[UY] UCL
 https://livedelta.cdn.antel.net.uy/out/u/url_canalu_2.m3u8?m=1670250741
 #EXTINF:-1 tvg-id="CanalDiplomatico.ve" tvg-logo="" group-title="Documentales",[VE] Canal Diplomatico
@@ -1197,6 +1193,8 @@ https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1 tvg-id="RadioYguazuTV.ar" tvg-logo="" group-title="Entretenimiento",[AR] Radio Yguazú TV
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="" group-title="Entretenimiento",[AR] Sony Channel
+http://138.121.15.230:9002/SONY/index.m3u8
 #EXTINF:-1 tvg-id="Telemax.ar" tvg-logo="" group-title="Entretenimiento",[AR] Telemax
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-id="BoliviaPuntoTV.bo" tvg-logo="" group-title="Entretenimiento",[BO] Bolivia Punto TV
@@ -1259,6 +1257,8 @@ https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/1
 https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Entretenimiento",[CO] TLC Latin America (1080p)
 http://38.134.250.110:8000/play/a00n/index.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Entretenimiento",[CO] TNT Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="TVGolfoUraba.co@SD" tvg-logo="https://i.imgur.com/Nd5axnS.png" group-title="Entretenimiento",[CO] TV Golfo Uraba
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 #EXTINF:-1 tvg-id="OPA.cr" tvg-logo="" group-title="Entretenimiento",[CR] ¡OPA!
@@ -1329,7 +1329,7 @@ https://s.emisoras.tv:8081/telerayo/index.m3u8
 #EXTINF:-1 tvg-id="TVCentro272HD.hn" tvg-logo="" group-title="Entretenimiento",[HN] TV Centro 27.2 HD
 https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
 #EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-logo="" group-title="Entretenimiento",[MX] Azteca Internacional
-http://167.249.23.102:8000/play/a0a3/index.m3u8
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="bitMe.mx" tvg-logo="" group-title="Entretenimiento",[MX] bitMe
 https://cablered.iptvperu.tv:1936/cablered/bitme-srt_new/playlist.m3u8
 #EXTINF:-1 tvg-id="bitMeLatinAmerica.mx" tvg-logo="" group-title="Entretenimiento",[MX] bitMe Latin America
@@ -1386,6 +1386,8 @@ https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8
 https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8
 #EXTINF:-1 tvg-id="CibaenaTV.do" tvg-logo="" group-title="Entretenimiento",[DO] Cibaeña TV
 https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
+#EXTINF:-1 tvg-id="ClaroVisionTV.do" tvg-logo="" group-title="Entretenimiento",[DO] Claro Vision TV
+https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 #EXTINF:-1 tvg-id="COCOTV.do" tvg-logo="" group-title="Entretenimiento",[DO] COCO TV
 https://edge.essastream.com/canalcocotv/playlist.m3u8
 #EXTINF:-1 tvg-id="GalaxiATeVe.do" tvg-logo="" group-title="Entretenimiento",[DO] Galaxia TV
@@ -1519,7 +1521,7 @@ https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8
 #EXTINF:-1 tvg-id="SantelTV.co@SD" tvg-logo="https://i.imgur.com/jmJx0jo.png" group-title="Religión",[CO] Santel TV
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
 #EXTINF:-1 tvg-id="TeleVid.co@SD" tvg-logo="https://i.imgur.com/OZ4kiXP.png" group-title="Religión",[CO] Tele Vid (1080p)
-http://200.122.223.13:55000/play/a01n/index.m3u8
+https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TuUniversoTV.co@SD" tvg-logo="https://i.imgur.com/e6esjLZ.jpg" group-title="Religión",[CO] Tu Universo TV (720p)
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 #EXTINF:-1 tvg-id="TVIpiales.co@SD" tvg-logo="https://i.imgur.com/ONkLzdn.jpg" group-title="Religión",[CO] TV Ipiales (720p)
@@ -1554,8 +1556,6 @@ https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArboldeVidaTV.sv" tvg-logo="" group-title="Religión",[SV] Árbol de Vida TV
 https://yupistream.top:19360/livearbol/livearbol.m3u8
-#EXTINF:-1 tvg-id="Canal63TVCatolicoCorinto.sv" tvg-logo="" group-title="Religión",[SV] Canal 63 TV Catolico Corinto
-http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
 #EXTINF:-1 tvg-id="Canal65.sv" tvg-logo="" group-title="Religión",[SV] Canal 65
 https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCaminoTV.sv" tvg-logo="" group-title="Religión",[SV] El Camino TV
@@ -1679,8 +1679,8 @@ https://s.emisoras.tv:8081/tve/index.m3u8
 https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 #EXTINF:-1 tvg-id="BAMOSTV.mx" tvg-logo="" group-title="Religión",[MX] BAMOS TV
 https://video2.getstreamhosting.com:19360/8092/8092.m3u8
-#EXTINF:-1 tvg-id="MariaVision.mx" tvg-logo="" group-title="Religión",[MX] Maria Vision
-http://200.122.223.13:55000/play/a022/index.m3u8
+#EXTINF:-1 tvg-id="MariaVision.mx" tvg-logo="" group-title="Religión",[MX] María Visión Mexico
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 #EXTINF:-1 tvg-id="MonteMaria.mx" tvg-logo="" group-title="Religión",[MX] Monte Maria
 https://5ca9af4645e15.streamlock.net/montemaria/videomontemaria/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioyTelevisionCrisoldelaAlegria.mx" tvg-logo="" group-title="Religión",[MX] Radio y Televisión Crisol de la Alegría
@@ -1955,8 +1955,6 @@ https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 https://videohd.live:19360/8016/8016.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="" group-title="General",[AR] Telefe
 http://181.224.255.210:8001/play/a0q5
-#EXTINF:-1 tvg-id="TelefeBuenosAires.ar" tvg-logo="" group-title="General",[AR] Telefe Buenos Aires
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="General",[AR] Telefe Internacional
 http://200.115.120.1:8000/play/ca016/index.m3u8
 #EXTINF:-1 tvg-id="TelefeSalta.ar" tvg-logo="" group-title="General",[AR] Telefe Salta
@@ -2048,7 +2046,7 @@ https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo" tvg-logo="" group-title="General",[BO] Palenque TV
 http://15.204.246.24:8080/PalenqueTVSD/index.m3u8
 #EXTINF:-1 tvg-id="PAT.bo" tvg-logo="" group-title="General",[BO] PAT
-http://158.172.155.130:8000/play/a0e6/index.m3u8
+http://186.33.57.100:8000/play/a1vm/index.m3u8
 #EXTINF:-1 tvg-id="PIMEDIATV.bo" tvg-logo="" group-title="General",[BO] PI MEDIA TV
 https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-id="PlusTLT.bo" tvg-logo="" group-title="General",[BO] Plus TLT
@@ -2362,7 +2360,7 @@ https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 #EXTINF:-1 tvg-id="CanalDos.co@SD" tvg-logo="https://i.imgur.com/BYsyNHZ.jpg" group-title="General",[CO] Canal Dos (720p)
 http://131.221.41.94/hls/canal2.m3u8
 #EXTINF:-1 tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="General",[CO] Canal Institucional (1080p)
-http://190.61.47.54:8000/play/a00v/index.m3u8
+http://190.109.2.92:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-id="CanalMasTelevision.co@SD" tvg-logo="https://i.imgur.com/ODMa27W.jpg" group-title="General",[CO] Canal Mas Television (720p)
 https://movil.ejeserver.com/live/teledoradahd.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="General",[CO] Canal RCN (1080p)
@@ -2425,8 +2423,6 @@ https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
 https://eu1.servers10.com:8081/teleandes/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="General",[CO] Teleantioquia (1080p)
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
-#EXTINF:-1 tvg-id="TeleantioquiaPlus.co@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b0/TeleantioquiaPlus.svg/revision/latest/scale-to-width-down/320?cb=20260826013823&path-prefix=es" group-title="General",[CO] Teleantioquia Plus (1080p)
-http://200.122.223.13:55000/play/teleantioquia-go-tdt/index.m3u8
 #EXTINF:-1 tvg-id="Telebolivar.co@SD" tvg-logo="https://i.imgur.com/dYhnVoV.png" group-title="General",[CO] Telebolivar (720p)
 https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="General",[CO] Telecafe (Colombia) (1080p)
@@ -2435,8 +2431,8 @@ http://138.121.15.230:9002/TELECAFE/index.m3u8
 http://138.121.15.230:9002/TELECARIBE/index.m3u8
 #EXTINF:-1 tvg-id="TelecaribePlus.co@SD" tvg-logo="https://i.imgur.com/su7Y5bC.png" group-title="General",[CO] Telecaribe Plus (720p)
 https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Teleislas.co@SD" tvg-logo="https://i.imgur.com/aKHGRyk.png" group-title="General",[CO] Teleislas (720p)
-http://190.61.47.54:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="Teleislas.co@SD" tvg-logo="https://i.imgur.com/aKHGRyk.png" group-title="General",[CO] Teleislas (576p)
+http://181.78.211.244:8005/play/a08d/index.m3u8
 #EXTINF:-1 tvg-id="Telemedellin.co@SD" tvg-logo="https://i.imgur.com/6NGOIhH.png" group-title="General",[CO] Telemedellin (1080p)
 http://181.78.82.130:8000/play/a0ru/index.m3u8
 #EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-logo="https://i.imgur.com/WZeMZNy.png" group-title="General",[CO] TeleNostalgia (1080p)
@@ -2447,8 +2443,6 @@ http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/telequindio/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesangil.co@SD" tvg-logo="https://i.ibb.co/27Pzdvw/cropped-TELESANGIL-LOGO-1.png" group-title="General",[CO] Telesangil (720p)
 https://live20.bozztv.com/akamaissh101/ssh101/telesangil/playlist.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="General",[CO] TNT Latin America Colombia (1080p)
-http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="Trece.co@SD" tvg-logo="https://i.imgur.com/jsuXXIg.png" group-title="General",[CO] Trece (Colombia) (1080p)
 http://190.60.46.228:8888/play/a030/index.m3u8
 #EXTINF:-1 tvg-id="TVRivera.co@SD" tvg-logo="https://i.imgur.com/BmwZNWm.png" group-title="General",[CO] TV Rivera [Not 24/7]
@@ -3432,8 +3426,6 @@ https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8
 https://tv.mitvparaguay.com/hls?device_id=dev-461bff6d-cacc-48ea-94b8-02271afb3525&id=snt
 #EXTINF:-1 tvg-id="SURTVItapua.py" tvg-logo="" group-title="General",[PY] SUR TV Itapua
 http://45.170.130.224:8000/play/a036/index.m3u8?hls
-#EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="" group-title="General",[PY] Telefuturo
-http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1 tvg-id="TVAire.py" tvg-logo="" group-title="General",[PY] TV Aire
 https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 #EXTINF:-1 tvg-id="TVCanindeyu.py" tvg-logo="" group-title="General",[PY] TV Canindeyu
@@ -3548,7 +3540,7 @@ https://tv.ondadigital.pe/ondadigital/index.m3u8
 #EXTINF:-1 tvg-id="OzonoTV.pe" tvg-logo="" group-title="General",[PE] Ozono TV
 https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8
 #EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="" group-title="General",[PE] Panamericana TV
-http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+http://181.224.200.5:2277/play/kkio/index.m3u8
 #EXTINF:-1 tvg-id="PiuraTV.pe" tvg-logo="" group-title="General",[PE] PiuraTV
 https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="PlaneaTV.pe" tvg-logo="" group-title="General",[PE] Planea TV
@@ -3672,6 +3664,8 @@ https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
 #EXTINF:-1 tvg-id="AguilaTV.do" tvg-logo="" group-title="General",[DO] Aguila TV
 https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8
+#EXTINF:-1 tvg-id="AIONTV.do" tvg-logo="" group-title="General",[DO] AION TV
+https://edge.essastream.com/aiontelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcarrizosTV.do" tvg-logo="" group-title="General",[DO] Alcarrizos TV
 https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
 #EXTINF:-1 tvg-id="AltantoTV.do" tvg-logo="" group-title="General",[DO] Altanto TV
@@ -3684,6 +3678,8 @@ https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
 https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
 #EXTINF:-1 tvg-id="BajoTechoTV.do" tvg-logo="" group-title="General",[DO] Bajo Techo TV
 https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BaniVision.do" tvg-logo="" group-title="General",[DO] Bani Vision
+https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
 #EXTINF:-1 tvg-id="BebetoTV.do" tvg-logo="" group-title="General",[DO] Bebeto TV
 https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8
 #EXTINF:-1 tvg-id="BocaChicaTV.do" tvg-logo="" group-title="General",[DO] Boca Chica TV
@@ -3792,6 +3788,8 @@ https://live.larivision.net/livelan/live.m3u8
 https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8
 #EXTINF:-1 tvg-id="LenaTV.do" tvg-logo="" group-title="General",[DO] Lena TV
 https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8
+#EXTINF:-1 tvg-id="LunaTVCanal53.do" tvg-logo="" group-title="General",[DO] Luna TV Canal 53
+https://stream.lunatv.do/hls/prueba.m3u8
 #EXTINF:-1 tvg-id="MakinaTV.do" tvg-logo="" group-title="General",[DO] Makina TV
 https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8
 #EXTINF:-1 tvg-id="ManaclarTelevision.do" tvg-logo="" group-title="General",[DO] Manaclar Television
@@ -3832,6 +3830,8 @@ https://edge.essastream.com/portaldigital/index.m3u8
 https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8
 #EXTINF:-1 tvg-id="PuntoTV.do" tvg-logo="" group-title="General",[DO] Punto TV
 https://fox.hostlagarto.com:8081/puntotv/index.m3u8
+#EXTINF:-1 tvg-id="RTelevision.do" tvg-logo="" group-title="General",[DO] R Television
+https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="ReadyTVCanal6.do" tvg-logo="" group-title="General",[DO] Ready TV Canal 6
 https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
 #EXTINF:-1 tvg-id="ReporteroTV.do" tvg-logo="" group-title="General",[DO] Reportero TV
@@ -3884,6 +3884,8 @@ https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
 https://streaming.grupomediosdelnorte.com:19360/telecomerciotv/telecomerciotv.m3u8
 #EXTINF:-1 tvg-id="Telecontacto.do" tvg-logo="" group-title="General",[DO] Telecontacto
 https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
+#EXTINF:-1 tvg-id="Telefuturo.do" tvg-logo="" group-title="General",[DO] Telefuturo
+https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8
 #EXTINF:-1 tvg-id="Teleimpacto.do" tvg-logo="" group-title="General",[DO] Teleimpacto
 https://vpss2003.streamprolive.com/hls/live.m3u8
 #EXTINF:-1 tvg-id="TelemetroTV.do" tvg-logo="" group-title="General",[DO] Telemetro TV
@@ -3904,6 +3906,8 @@ https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8
 https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8
 #EXTINF:-1 tvg-id="Teleunion.do" tvg-logo="" group-title="General",[DO] Teleunion
 http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleuniverso.do" tvg-logo="" group-title="General",[DO] Teleuniverso
+https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8
 #EXTINF:-1 tvg-id="Telever.do" tvg-logo="" group-title="General",[DO] Telever
 https://soportedvb.click:3413/live/televerlive.m3u8
 #EXTINF:-1 tvg-id="TenarensesTV.do" tvg-logo="" group-title="General",[DO] Tenarenses TV
@@ -4034,10 +4038,6 @@ http://45.228.234.9:8000/play/a06g/index.m3u8
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
 #EXTINF:-1 tvg-id="Primired.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Primired [respaldo 2]
 https://cdn.kift.live/webtv/Primired/index.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="" group-title="Respaldos manuales",[MX] Sony Channel [respaldo 2]
-https://streaming.onnethn.com/SONY_HD/index.m3u8
-#EXTINF:-1 tvg-id="StarChannel.cl" tvg-logo="" group-title="Respaldos manuales",[CO] Star Channel [respaldo 2]
-http://190.61.47.54:8000/play/a035/index.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Respaldos manuales",[AR] Space (1080p) [respaldo 2]
 https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Respaldos manuales",[AR] Space (1080p) [respaldo 3]
@@ -4133,8 +4133,6 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
 http://181.78.211.244:8005/play/a09n
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Tlnovelas Latin America [respaldo 3]
 https://streaming.onnethn.com/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Latina Clasicos [respaldo 2]
-https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Plim Plim [respaldo 2]
 http://200.115.120.1:8000/play/ca091/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Plim Plim [respaldo 3]
@@ -4146,18 +4144,16 @@ http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 4]
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 5]
-http://45.185.163.75:8000/play/a02j/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 6]
 https://barinaslive1.boldmss.com/DISNEY/DISNEY.isml/DISNEY.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 7]
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 6]
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 8]
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 7]
 http://38.250.174.39:8199/play/a03h/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 9]
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 8]
 http://190.14.10.19:16000/play/a06z/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 10]
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 9]
 http://138.59.227.20:8000/play/a06w/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 11]
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Respaldos manuales",[AR] Disney Channel Latin America (1080p) [respaldo 10]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Respaldos manuales",[AR] Disney Jr. Latin America (1080p) [respaldo 2]
@@ -4273,10 +4269,8 @@ http://187.102.210.46/ATV/index.m3u8
 #EXTINF:-1 tvg-id="ATV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] ATV [respaldo 3]
 http://38.250.174.39:8199/play/a03x/index.m3u8
 #EXTINF:-1 tvg-id="ATV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] ATV [respaldo 4]
-http://45.171.108.253:8888/ATV/index.m3u8
-#EXTINF:-1 tvg-id="ATV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] ATV [respaldo 5]
 http://190.93.224.42/ATV-PLUS/index.m3u8
-#EXTINF:-1 tvg-id="ATV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] ATV [respaldo 6]
+#EXTINF:-1 tvg-id="ATV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] ATV [respaldo 5]
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvplus.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalN.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Canal N [respaldo 2]
 http://38.250.174.39:8199/play/a03o/index.m3u8
@@ -4303,6 +4297,8 @@ http://38.250.174.39:8199/play/a03y/index.m3u8
 https://live.obslivestream.com/selvatv/index.m3u8
 #EXTINF:-1 tvg-id="TVPeruNoticias.pe" tvg-logo="" group-title="Respaldos manuales",[PE] TV Peru Noticias [respaldo 2]
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/tvperunoticias.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="RNN.do" tvg-logo="" group-title="Respaldos manuales",[DO] RNN DOS [respaldo 2]
+https://live.obitv.com.do/canal27.m3u8
 #EXTINF:-1 tvg-id="TelenewsTV.do" tvg-logo="" group-title="Respaldos manuales",[DO] Telenews TV [respaldo 2]
 https://hilandofinotv.essastream.com:3480/live/telenewscanallive.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve" tvg-logo="" group-title="Respaldos manuales",[VE] ANTV [respaldo 2]
@@ -4317,14 +4313,8 @@ http://181.78.211.244:8005/play/a0cc/index.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/telesur.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="" group-title="Respaldos manuales",[VE] Telesur English [respaldo 6]
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="" group-title="Respaldos manuales",[AR] ESPN Premium HD [respaldo 2]
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-#EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="" group-title="Respaldos manuales",[AR] ESPN Premium HD [respaldo 3]
-http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Fox Sports HD [respaldo 2]
 http://138.59.227.20:8000/play/a085/index.m3u8
-#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Fox Sports HD [respaldo 3]
-http://158.172.155.130:8000/play/a09x/index.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="" group-title="Respaldos manuales",[AR] TyC Sports [respaldo 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
@@ -4404,17 +4394,13 @@ https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
 http://45.171.64.30:6060/play/a010/index.m3u8
 #EXTINF:-1 tvg-id="MasMusicaFM.co@SD" tvg-logo="https://i.imgur.com/tCg7owd.png" group-title="Respaldos manuales",[CO] MasMusica FM (720p) [respaldo 2]
 https://video.ejeserver.com/live/masmusica.m3u8
-#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co@SD" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Respaldos manuales",[CO] Radio La Kalle 96.9 FM Bogota (1080p) [respaldo 2]
-https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Respaldos manuales",[CO] Rumba TV (1080p) [respaldo 2]
 http://138.94.3.106:8000/play/a04r/index.m3u8
 #EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Respaldos manuales",[CO] Rumba TV (1080p) [respaldo 3]
 http://186.148.196.100:8000/play/a02h
 #EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Respaldos manuales",[CO] Rumba TV (1080p) [respaldo 4]
-http://190.61.47.54:8000/play/a01l/index.m3u8
-#EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Respaldos manuales",[CO] Rumba TV (1080p) [respaldo 5]
 http://190.124.20.69/RumbaTV/index.m3u8
-#EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Respaldos manuales",[CO] Rumba TV (1080p) [respaldo 6]
+#EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Respaldos manuales",[CO] Rumba TV (1080p) [respaldo 5]
 https://cdnbarinas.tvzamora.com/rumbatv/index.m3u8
 #EXTINF:-1 tvg-id="VideoTourChannel.cr" tvg-logo="" group-title="Respaldos manuales",[CR] Video Tour Channel [respaldo 2]
 http://k4.usastreams.com/videotour/videotour/playlist.m3u8
@@ -4423,10 +4409,8 @@ https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Bandamax [respaldo 2]
 https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-logo="" group-title="Respaldos manuales",[MX] TeleHit [respaldo 2]
-http://190.61.47.54:8000/play/a029/index.m3u8
-#EXTINF:-1 tvg-id="TeleHit.mx" tvg-logo="" group-title="Respaldos manuales",[MX] TeleHit [respaldo 3]
 http://200.115.120.1:8000/play/ca048/index.m3u8
-#EXTINF:-1 tvg-id="TeleHit.mx" tvg-logo="" group-title="Respaldos manuales",[MX] TeleHit [respaldo 4]
+#EXTINF:-1 tvg-id="TeleHit.mx" tvg-logo="" group-title="Respaldos manuales",[MX] TeleHit [respaldo 3]
 https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 #EXTINF:-1 tvg-id="CorazonTV.pa" tvg-logo="" group-title="Respaldos manuales",[PA] Corazon TV [respaldo 2]
 https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8
@@ -4456,18 +4440,14 @@ http://15.204.246.24:8080/Mega2HD/index.m3u8
 http://186.33.57.100:8000/play/a2q5/index.m3u8
 #EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" group-title="Respaldos manuales",[CO] El Mundo del Campo (1080p) [respaldo 2]
 https://movil.ejeserver.com/live/elmundodelcampo.m3u8
-#EXTINF:-1 tvg-id="TeleAmiga.co@SD" tvg-logo="https://i.imgur.com/gBZFZNv.png" group-title="Respaldos manuales",[CO] Tele Amiga (720p) [respaldo 2]
+#EXTINF:-1 tvg-id="TeleAmiga.co@SD" tvg-logo="https://i.imgur.com/gBZFZNv.png" group-title="Respaldos manuales",[CO] Tele Amiga (480p) [Not 24/7] [respaldo 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-logo="https://i.imgur.com/9nzY7Ch.png" group-title="Respaldos manuales",[CO] TVAgro (1080p) [respaldo 2]
 http://168.228.44.241:9999/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-logo="https://i.imgur.com/9nzY7Ch.png" group-title="Respaldos manuales",[CO] TVAgro (1080p) [respaldo 3]
 http://181.78.211.244:8005/play/a06z/index.m3u8
-#EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-logo="https://i.imgur.com/9nzY7Ch.png" group-title="Respaldos manuales",[CO] TVAgro (1080p) [respaldo 4]
-http://186.33.57.100:8000/play/a1t8/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.co@SD" tvg-logo="https://i.imgur.com/euy5zp6.png" group-title="Respaldos manuales",[CO] Zoom (Colombia) (1080p) [respaldo 2]
-http://200.122.223.13:55000/play/zoom-banda-ku/index.m3u8
-#EXTINF:-1 tvg-id="Zoom.co@SD" tvg-logo="https://i.imgur.com/euy5zp6.png" group-title="Respaldos manuales",[CO] Zoom (Colombia) (1080p) [respaldo 3]
 http://181.78.79.131:8000/play/a0sg
 #EXTINF:-1 tvg-id="El33.es" tvg-logo="" group-title="Respaldos manuales",[ES] El 33 Originals [respaldo 2]
 https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8
@@ -4493,6 +4473,8 @@ https://s.emisoras.tv:8081/metrotv/index.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8
 #EXTINF:-1 tvg-id="NeoTV.ar" tvg-logo="" group-title="Respaldos manuales",[PE] Neo TV [respaldo 3]
 https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="" group-title="Respaldos manuales",[MX] Sony Channel [respaldo 2]
+https://streaming.onnethn.com/SONY_HD/index.m3u8
 #EXTINF:-1 tvg-id="Telemax.ar" tvg-logo="" group-title="Respaldos manuales",[DO] Telemax [respaldo 2]
 https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Telemax.ar" tvg-logo="" group-title="Respaldos manuales",[GT] Telemax [respaldo 3]
@@ -4505,6 +4487,8 @@ https://tv.cineramatvbo.com/hls/stream.m3u8
 https://panel.tvstream.cl:1936/puekxmssxt/puekxmssxt/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalNets.co@SD" tvg-logo="https://i.imgur.com/edaAexc.png" group-title="Respaldos manuales",[CO] Canal Nets (720p) [Not 24/7] [respaldo 2]
 https://video.ejeserver.com/live/nets.m3u8
+#EXTINF:-1 tvg-id="HogarTV.co@SD" tvg-logo="https://i.imgur.com/zqovMhf.png" group-title="Respaldos manuales",[CO] Hogar TV (1080p) [respaldo 2]
+https://cdnbarinas.tvzamora.com/hogartv/index.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Respaldos manuales",[CO] RCN Mas (1080p) [respaldo 2]
 http://45.226.205.96:48000/play/a0af/index.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Respaldos manuales",[CO] RCN Mas (1080p) [respaldo 3]
@@ -4527,8 +4511,6 @@ https://rtvelivestream.rtve.es/eventual/gofast/playm20_main.m3u8
 https://cdn1.etbon.eus/etb2on/index.mpd
 #EXTINF:-1 tvg-id="RSVHonduras.hn" tvg-logo="" group-title="Respaldos manuales",[HN] RSV Honduras [respaldo 2]
 https://live20.bozztv.com/dvrfl03/hondu/hondu-rsvhonduras/index.m3u8
-#EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Azteca Internacional [respaldo 2]
-https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="bitMe.mx" tvg-logo="" group-title="Respaldos manuales",[MX] bitMe [respaldo 2]
 http://200.229.147.210:9999/play/a01y/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Distrito Comedia [respaldo 2]
@@ -4536,8 +4518,6 @@ http://45.5.57.58:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Distrito Comedia [respaldo 3]
 http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Distrito Comedia [respaldo 4]
-http://190.61.47.54:8000/play/a028/index.m3u8
-#EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Distrito Comedia [respaldo 5]
 https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 #EXTINF:-1 tvg-id="TeleplaySureste.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Teleplay Sureste [respaldo 2]
 https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8
@@ -4597,8 +4577,6 @@ https://streamtv.novotempo.com/CDN-TV-ES/smil:tvnuevotiempo.smil/playlist.m3u8
 https://cnn.hostlagarto.com/televida/playlist.m3u8
 #EXTINF:-1 tvg-id="CMBTelevision.co@SD" tvg-logo="https://i.imgur.com/akGKPsk.png" group-title="Respaldos manuales",[CO] CMB Television (1080p) [respaldo 2]
 https://hls-m9hrfayq-livepush.akamaized.net/live_cdn/nsxlDfnVmUyEy/eme2QCj5oX02cY/index.m3u8
-#EXTINF:-1 tvg-id="Cristovision.co@SD" tvg-logo="https://i.imgur.com/XIhCUY9.png" group-title="Respaldos manuales",[CO] Cristovision (720p) [respaldo 2]
-http://200.122.223.13:55000/play/cristovision-ses-6/index.m3u8
 #EXTINF:-1 tvg-id="OasisTV.co@SD" tvg-logo="https://i.imgur.com/VKYzFpZ.png" group-title="Respaldos manuales",[PY] Oasis TV (Colombia) (720p) [Not 24/7] [respaldo 2]
 https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 #EXTINF:-1 tvg-id="TeleVid.co@SD" tvg-logo="https://i.imgur.com/OZ4kiXP.png" group-title="Respaldos manuales",[CO] Tele Vid (1080p) [respaldo 2]
@@ -4657,8 +4635,6 @@ https://viewhn.com/jbn_live/enlace/playlist.m3u8
 https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcanceTV.mx" tvg-logo="" group-title="Respaldos manuales",[VE] Alcance TV [respaldo 2]
 https://rv100.globalhost1.com:3516/live/tjjqdqurlive.m3u8
-#EXTINF:-1 tvg-id="MariaVision.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Maria Vision [respaldo 2]
-https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 #EXTINF:-1 tvg-id="AndesTelevision.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Andes Television [respaldo 2]
 https://stmv2.srvif.com/tvsicuani/tvsicuani/playlist.m3u8
 #EXTINF:-1 tvg-id="JN19.pe" tvg-logo="" group-title="Respaldos manuales",[PE] JN 19 [respaldo 2]
@@ -4686,10 +4662,8 @@ https://k-fra32.x10.network/Clrs/test/hls/1158394/playlist.m3u8
 #EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar" tvg-logo="" group-title="Respaldos manuales",[AR] El Trece Internacional Latin America [respaldo 2]
 https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="" group-title="Respaldos manuales",[AR] NET TV [respaldo 2]
-http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
-#EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="" group-title="Respaldos manuales",[AR] NET TV [respaldo 3]
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="" group-title="Respaldos manuales",[AR] NET TV [respaldo 4]
+#EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="" group-title="Respaldos manuales",[AR] NET TV [respaldo 3]
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NGFederal.ar" tvg-logo="" group-title="Respaldos manuales",[AR] NG Federal [respaldo 2]
 https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
@@ -4736,10 +4710,8 @@ https://live.ctvbolivia.com/hls/ctv.m3u8
 #EXTINF:-1 tvg-id="FAPTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] FAP TV [respaldo 2]
 https://nd106.republicaservers.com/hls/c7284/index.m3u8
 #EXTINF:-1 tvg-id="Gigavision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Gigavision La Paz [respaldo 2]
-http://158.172.155.130:8000/play/a0e7/index.m3u8
-#EXTINF:-1 tvg-id="Gigavision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Gigavision La Paz [respaldo 3]
 https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
-#EXTINF:-1 tvg-id="Gigavision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Gigavision La Paz [respaldo 4]
+#EXTINF:-1 tvg-id="Gigavision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Gigavision La Paz [respaldo 3]
 https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8
 #EXTINF:-1 tvg-id="GoGoPlayTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] GoGoPlayTV [respaldo 2]
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
@@ -4753,8 +4725,6 @@ https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8
 http://190.181.61.93:8000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Palenque TV [respaldo 3]
 https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8
-#EXTINF:-1 tvg-id="PAT.bo" tvg-logo="" group-title="Respaldos manuales",[BO] PAT [respaldo 2]
-http://186.33.57.100:8000/play/a1vm/index.m3u8
 #EXTINF:-1 tvg-id="PTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] PTV [respaldo 2]
 https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8
 #EXTINF:-1 tvg-id="RedCCTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Red CCTV [respaldo 2]
@@ -4877,36 +4847,24 @@ https://unlimited6-cl.dps.live/vtv/vtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BUMTelevision.co@SD" tvg-logo="https://i.imgur.com/I0eGYI0.png" group-title="Respaldos manuales",[CO] BUM Television (720p) [Not 24/7] [respaldo 2]
 https://video.ejeserver.com/live/visiondorada.m3u8
 #EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 2]
-http://200.122.223.13:55000/play/canal-1-tdt/index.m3u8
-#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 3]
 http://38.134.250.110:8000/play/a014/index.m3u8
-#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 4]
-http://190.61.47.54:8000/play/a00u/index.m3u8
-#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 5]
+#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 3]
 https://barinaslive1.boldmss.com/CANAL1/CANAL1.isml/CANAL1.m3u8
-#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 6]
+#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 4]
 http://138.121.15.230:9002/CANAL-UNO/index.m3u8
-#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 7]
+#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CO] Canal 1 (Colombia) (1080p) [respaldo 5]
 https://cdnbarinas.tvzamora.com/canaluno/index.m3u8
-#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CR] Canal 1 (Colombia) (1080p) [respaldo 8]
+#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="Respaldos manuales",[CR] Canal 1 (Colombia) (1080p) [respaldo 6]
 https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
 #EXTINF:-1 tvg-id="Canal8TVPlus.co@SD" tvg-logo="https://i.imgur.com/peOIG1F.png" group-title="Respaldos manuales",[CO] Canal 8 TV+ (720p) [respaldo 2]
 https://video.ejeserver.com/live/canal8tv.m3u8
 #EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-logo="https://i.imgur.com/zAYtbYi.png" group-title="Respaldos manuales",[CO] Canal Capital (1080p) [respaldo 2]
-http://200.122.223.13:55000/play/canal-capital-banda-ku/index.m3u8
-#EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-logo="https://i.imgur.com/zAYtbYi.png" group-title="Respaldos manuales",[CO] Canal Capital (1080p) [respaldo 3]
-http://190.61.47.54:8000/play/a00x/index.m3u8
-#EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-logo="https://i.imgur.com/zAYtbYi.png" group-title="Respaldos manuales",[CO] Canal Capital (1080p) [respaldo 4]
 https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
 #EXTINF:-1 tvg-id="CanalDos.co@SD" tvg-logo="https://i.imgur.com/BYsyNHZ.jpg" group-title="Respaldos manuales",[CO] Canal Dos (720p) [respaldo 2]
 https://stream2.micanal2.tv/hls/canal2.m3u8
 #EXTINF:-1 tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Respaldos manuales",[CO] Canal Institucional (1080p) [respaldo 2]
-http://190.109.2.92:8000/play/a00z/index.m3u8
-#EXTINF:-1 tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Respaldos manuales",[CO] Canal Institucional (1080p) [respaldo 3]
-http://200.122.223.13:55000/play/canal-institucional-tdt/index.m3u8
-#EXTINF:-1 tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Respaldos manuales",[CO] Canal Institucional (1080p) [respaldo 4]
 https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Respaldos manuales",[CO] Canal Institucional (1080p) [respaldo 5]
+#EXTINF:-1 tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Respaldos manuales",[CO] Canal Institucional (1080p) [respaldo 3]
 http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
 #EXTINF:-1 tvg-id="CanalMasTelevision.co@SD" tvg-logo="https://i.imgur.com/ODMa27W.jpg" group-title="Respaldos manuales",[CO] Canal Mas Television (720p) [respaldo 2]
 https://video.ejeserver.com/live/teledoradahd.m3u8
@@ -4921,26 +4879,20 @@ http://181.205.130.194:4000/play/a0dl
 #EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 6]
 http://190.60.46.228:8888/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 7]
-http://190.61.47.54:8000/play/a01f/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 8]
 http://190.109.2.92:8000/play/a00w/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 9]
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 8]
 http://200.59.191.177:8000/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 10]
-http://200.122.223.13:55000/play/rcn-hd-tdt/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 11]
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 9]
 https://barinaslive1.boldmss.com/RCN/RCN.isml/RCN.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 12]
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 10]
 http://186.33.57.100:8000/play/a2ns/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 13]
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Respaldos manuales",[CO] Canal RCN (1080p) [respaldo 11]
 https://tinyurl.com/COLcanalrcn
 #EXTINF:-1 tvg-id="CanalTRO.co@SD" tvg-logo="https://i.imgur.com/ZS5WTCd.png" group-title="Respaldos manuales",[CO] Canal TRO (1080p) [respaldo 2]
 http://181.78.82.130:8000/play/a0o1/index.m3u8
 #EXTINF:-1 tvg-id="CanalTRO.co@SD" tvg-logo="https://i.imgur.com/ZS5WTCd.png" group-title="Respaldos manuales",[CO] Canal TRO (1080p) [respaldo 3]
 http://181.78.211.244:8005/play/a08c/index.m3u8
 #EXTINF:-1 tvg-id="CanalTRO.co@SD" tvg-logo="https://i.imgur.com/ZS5WTCd.png" group-title="Respaldos manuales",[CO] Canal TRO (1080p) [respaldo 4]
-http://190.61.47.54:8000/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="CanalTRO.co@SD" tvg-logo="https://i.imgur.com/ZS5WTCd.png" group-title="Respaldos manuales",[CO] Canal TRO (1080p) [respaldo 5]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/canaltro2live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Respaldos manuales",[CO] Caracol HD2 (1080p) [respaldo 2]
@@ -4950,19 +4902,17 @@ http://190.109.2.92:8000/play/a05u/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 2]
 http://45.238.141.222:8000/play/a0oo/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 3]
-http://167.249.23.102:8000/play/a0ax/index.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 4]
 http://168.196.127.137:6001/play/a09m/index.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 5]
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 4]
 http://168.228.44.241:9999/play/a03z/index.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 6]
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 5]
 http://190.123.76.22:8002/play/a06j/index.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 7]
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 6]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 8]
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 7]
 http://200.115.120.1:8000/play/ca067/index.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 9]
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Respaldos manuales",[CO] Caracol Internacional (1080p) [respaldo 8]
 http://138.59.177.78:9999/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 2]
 http://45.166.93.156:9999/play/a0f5/index.m3u8
@@ -4980,82 +4930,72 @@ http://138.94.3.106:8000/play/a06z
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 8]
 http://138.121.15.230:9002/CARACOL/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 9]
-http://167.249.23.102:8000/play/a0i1/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 10]
 http://167.250.223.26:9998/play/a05e/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 11]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 10]
 http://168.228.44.241:9997/play/a03t/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 12]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 11]
 http://179.1.199.50:9000/play/a0a1/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 13]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 12]
 http://179.60.224.196:8000/play/a0hw/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 14]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 13]
 http://181.78.8.199:8000/play/a0b0/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 15]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 14]
 http://181.78.8.199:8000/play/a0jz/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 16]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 15]
 http://181.78.12.119:16123/play/ch58/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 17]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 16]
 http://181.78.12.119:16123/play/ch58a/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 18]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 17]
 http://181.78.12.119:16123/play/ch58b/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 19]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 18]
 http://181.78.17.228:8081/CARACOL-HD/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 20]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 19]
 http://181.78.21.38:8000/play/a0b5/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 21]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 20]
 http://181.78.21.38:8000/play/a0cv/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 22]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 21]
 http://181.78.64.206:10000/play/a0w4/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 23]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 22]
 http://181.78.79.131:8000/play/a0sb
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 24]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 23]
 http://181.79.87.131:8000/play/a0f0/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 25]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 24]
 http://181.205.130.194:4000/play/a0ck
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 26]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 25]
 http://181.205.130.194:4000/play/a0dz
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 27]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 26]
 http://181.225.190.242:8000/play/a00q
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 28]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 27]
 http://186.148.182.83:8000/play/a0al/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 29]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 28]
 http://190.60.46.228:8888/play/a04c/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 30]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 29]
 http://190.61.42.218:9000/play/a09n/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 31]
-http://190.61.47.54:8000/play/a01e/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 32]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 30]
 http://190.109.2.92:8000/play/a00q/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 33]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 31]
 http://190.110.96.238:8000/play/a0mu/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 34]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 32]
 http://190.121.140.222:8081/CARACOL/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 35]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 33]
 http://200.59.191.177:8000/play/a001/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 36]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 34]
 http://200.115.96.61:9090/play/a0jk/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 37]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 35]
 http://200.115.120.1:8000/play/ca070/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 38]
-http://200.122.223.13:55000/play/canal-caracol-banda-ku/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 39]
-http://200.122.223.13:55000/play/caracol-tv-hd-tdt/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 40]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 36]
 http://200.122.232.149:8000/play/a020/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 41]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 37]
 http://201.216.147.90:8729/play/a01v
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 42]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 38]
 https://barinaslive1.boldmss.com/CARACOL/CARACOL.isml/CARACOL.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 43]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 39]
 http://181.79.86.130:8000/play/a04w/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 44]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 40]
 http://186.33.57.100:8000/play/a2nr/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 45]
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Respaldos manuales",[CO] Caracol TV (1080p) [respaldo 41]
 https://tinyurl.com/COLcanalcaracol
 #EXTINF:-1 tvg-id="CitytvBogota.co@SD" tvg-logo="https://i.imgur.com/h7K9EW9.png" group-title="Respaldos manuales",[CO] Citytv Bogota (1080p) [respaldo 2]
-http://200.122.223.13:55000/play/city-tv-banda-ku/index.m3u8
-#EXTINF:-1 tvg-id="CitytvBogota.co@SD" tvg-logo="https://i.imgur.com/h7K9EW9.png" group-title="Respaldos manuales",[CO] Citytv Bogota (1080p) [respaldo 3]
 https://cdnbarinas.tvzamora.com/citytv/index.m3u8
 #EXTINF:-1 tvg-id="CNCBugavision.co@SD" tvg-logo="https://i.imgur.com/zJAwnvd.png" group-title="Respaldos manuales",[CO] CNC Bugavision (720p) [respaldo 2]
 https://video.ejeserver.com/live/cncbuga.m3u8
@@ -5070,10 +5010,6 @@ http://170.238.200.199/nuestra-tele/index.m3u8
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD" tvg-logo="https://i.imgur.com/JoGQqmP.png" group-title="Respaldos manuales",[CO] Nuestra Tele Internacional (1080p) [respaldo 3]
 http://181.78.8.199:8000/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-id="SenalColombia.co@SD" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Respaldos manuales",[CO] Senal Colombia (1080p) [respaldo 2]
-http://200.122.223.13:55000/play/senal-colombia-tdt/index.m3u8
-#EXTINF:-1 tvg-id="SenalColombia.co@SD" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Respaldos manuales",[CO] Senal Colombia (1080p) [respaldo 3]
-http://190.61.47.54:8000/play/a00w/index.m3u8
-#EXTINF:-1 tvg-id="SenalColombia.co@SD" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Respaldos manuales",[CO] Senal Colombia (1080p) [respaldo 4]
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 2]
 http://181.78.82.130:8000/play/a0rs/index.m3u8
@@ -5082,15 +5018,13 @@ http://181.78.211.244:8005/play/a07y/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 4]
 http://190.60.46.228:8888/play/a02r/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 5]
-http://190.61.47.54:8000/play/a00z/index.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 6]
 http://200.115.120.1:8000/play/ca246/index.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 7]
+#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 6]
 http://38.134.250.110:8000/play/a012/index.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 8]
+#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 9]
+#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Respaldos manuales",[CO] Teleantioquia (1080p) [respaldo 8]
 http://200.50.155.180:8010/play/TELEANTIOQUIA/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="Respaldos manuales",[CO] Telecafe (Colombia) (1080p) [respaldo 2]
 http://181.78.16.156:18000/play/a0dt
@@ -5106,18 +5040,14 @@ https://liveingesta318.cdnmedia.tv/telecafelive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Respaldos manuales",[CO] Telecaribe (1080p) [respaldo 2]
 http://181.78.82.130:8000/play/a0rt/index.m3u8
 #EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Respaldos manuales",[CO] Telecaribe (1080p) [respaldo 3]
-http://190.61.47.54:8000/play/a010/index.m3u8
-#EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Respaldos manuales",[CO] Telecaribe (1080p) [respaldo 4]
 http://38.134.250.110:8000/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Respaldos manuales",[CO] Telecaribe (1080p) [respaldo 5]
+#EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Respaldos manuales",[CO] Telecaribe (1080p) [respaldo 4]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TelecaribePlus.co@SD" tvg-logo="https://i.imgur.com/su7Y5bC.png" group-title="Respaldos manuales",[CO] Telecaribe Plus (720p) [respaldo 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Teleislas.co@SD" tvg-logo="https://i.imgur.com/aKHGRyk.png" group-title="Respaldos manuales",[CO] Teleislas (720p) [respaldo 2]
-http://181.78.211.244:8005/play/a08d/index.m3u8
-#EXTINF:-1 tvg-id="Teleislas.co@SD" tvg-logo="https://i.imgur.com/aKHGRyk.png" group-title="Respaldos manuales",[CO] Teleislas (720p) [respaldo 3]
+#EXTINF:-1 tvg-id="Teleislas.co@SD" tvg-logo="https://i.imgur.com/aKHGRyk.png" group-title="Respaldos manuales",[CO] Teleislas (576p) [respaldo 2]
 https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
 #EXTINF:-1 tvg-id="Telemedellin.co@SD" tvg-logo="https://i.imgur.com/6NGOIhH.png" group-title="Respaldos manuales",[CO] Telemedellin (1080p) [respaldo 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
@@ -5126,8 +5056,6 @@ https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.
 http://181.78.211.244:8005/play/a06y/index.m3u8
 #EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-logo="https://i.imgur.com/WZeMZNy.png" group-title="Respaldos manuales",[CO] TeleNostalgia (1080p) [respaldo 3]
 http://190.124.20.69/TeleNostalgia/index.m3u8
-#EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-logo="https://i.imgur.com/39hy97J.png" group-title="Respaldos manuales",[CO] Telepacifico (1080p) [respaldo 2]
-http://190.61.47.54:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-id="BestClasicosTV.cr" tvg-logo="" group-title="Respaldos manuales",[CR] BestClasicosTV [respaldo 2]
 https://acceso.mediosdecostarica.com:3873/multi_live/play.m3u8
 #EXTINF:-1 tvg-id="BestClasicosTV.cr" tvg-logo="" group-title="Respaldos manuales",[CR] BestClasicosTV [respaldo 3]
@@ -5472,13 +5400,11 @@ https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8
 #EXTINF:-1 tvg-id="OzonoTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Ozono TV [respaldo 2]
 http://vps.chasquirouter.com/salida/ozono.m3u8
 #EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Panamericana TV [respaldo 2]
-http://181.224.200.5:2277/play/kkio/index.m3u8
-#EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Panamericana TV [respaldo 3]
 http://190.93.224.42/PANAMERICANA/index.m3u8
-#EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Panamericana TV [respaldo 4]
+#EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Panamericana TV [respaldo 3]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/panamericana.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Panamericana TV [respaldo 5]
+#EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Panamericana TV [respaldo 4]
 http://38.250.174.39:8199/play/a03w/index.m3u8
 #EXTINF:-1 tvg-id="RegionTVCallao.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Region TV Callao [respaldo 2]
 https://servilive.com:3757/live/regiontvlive.m3u8
@@ -5576,6 +5502,8 @@ https://stream1.28tv.online/Simavision/index.m3u8
 https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperCanal.do" tvg-logo="" group-title="Respaldos manuales",[PE] Super Canal [respaldo 3]
 https://live.obslivestream.com/supercanal/index.m3u8
+#EXTINF:-1 tvg-id="Telefuturo.do" tvg-logo="" group-title="Respaldos manuales",[PY] Telefuturo [respaldo 2]
+http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1 tvg-id="ValleNuevoTV.do" tvg-logo="" group-title="Respaldos manuales",[DO] Valle Nuevo TV [respaldo 2]
 https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8
 #EXTINF:-1 tvg-id="Globovision.ve" tvg-logo="" group-title="Respaldos manuales",[VE] Globovision [respaldo 2]
