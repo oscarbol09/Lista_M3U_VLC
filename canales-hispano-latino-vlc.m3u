@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist snapshot from the public catalogs configured in TizenApp.
-# Generated: 2026-12-27T13:25:35.996Z
+# Generated: 2026-12-28T16:46:52.049Z
 # Includes Spanish-speaking countries and Latin America; geo-blocked and unresolved template links are omitted.
 # Main entry per channel comes first. Alternative links are listed under "Respaldos manuales" for manual testing.
 # Attribution: https://github.com/iptv-org/iptv | https://github.com/iptv-org/api | https://github.com/LaQuay/TDTChannels
@@ -33,32 +33,18 @@ http://45.171.64.30:6060/play/a04n/index.m3u8
 http://45.171.64.30:2000/play/a04o/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Películas",[CO] Warner Channel Colombia (1080p)
 http://38.134.250.110:8000/play/a029/index.m3u8
-#EXTINF:-1 tvg-id="AMCBreak.es" tvg-logo="" group-title="Películas",[ES] AMC Break
-http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
-#EXTINF:-1 tvg-id="AMCLiving.es" tvg-logo="" group-title="Películas",[ES] AMC Living
-http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
 #EXTINF:-1 tvg-id="Atrescine.es" tvg-logo="" group-title="Películas",[ES] Atrescine
 http://138.59.177.78:9999/play/a0fv/index.m3u8
-#EXTINF:-1 tvg-id="AXN.es" tvg-logo="" group-title="Películas",[ES] AXN
-http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 #EXTINF:-1 tvg-id="AXNCEE.es" tvg-logo="" group-title="Películas",[ES] AXN CEE Bulgary
 http://85.11.144.9:4222/AXN
 #EXTINF:-1 tvg-id="BOM.TV" tvg-logo="https://pbs.twimg.com/profile_images/2132459019826601984/PFGgrKY6_200x200.png" group-title="Películas",[ES] BOM Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
-#EXTINF:-1 tvg-id="CanalHollywood.es" tvg-logo="" group-title="Películas",[ES] Canal Hollywood
-http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.es" tvg-logo="" group-title="Películas",[ES] MyTime movie network Spain
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Somos.es" tvg-logo="" group-title="Películas",[ES] Somos
-http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
 #EXTINF:-1 tvg-id="RTVE_SomosCine.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="Películas",[ES] Somos Cine (RTVE)
 https://ztnr.rtve.es/ztnr/6909845.m3u8
 #EXTINF:-1 tvg-id="Squirrel.TV" tvg-logo="https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg" group-title="Películas",[ES] Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
-#EXTINF:-1 tvg-id="TCM.es" tvg-logo="" group-title="Películas",[ES] TCM
-http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
-#EXTINF:-1 tvg-id="XTRM.es" tvg-logo="" group-title="Películas",[ES] XTRM
-http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
 #EXTINF:-1 tvg-id="CineFriki.es" tvg-logo="" group-title="Películas",[ES] Zylo Cine Friki
 https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
 #EXTINF:-1 tvg-id="CineWestern.es" tvg-logo="" group-title="Películas",[ES] Zylo Cine Western
@@ -113,8 +99,6 @@ http://45.5.117.57:8999/play/a0gk/index.m3u8
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="TVEStar.es" tvg-logo="" group-title="Series",[ES] TVE Star HD
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-#EXTINF:-1 tvg-id="VinTV.es" tvg-logo="" group-title="Series",[ES] VinTV
-http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
 #EXTINF:-1 tvg-id="XPTVUS.es" tvg-logo="" group-title="Series",[ES] XPTV US
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 #EXTINF:-1 tvg-id="TodoNovelas.es" tvg-logo="" group-title="Series",[ES] Zylo Todo Novelas
@@ -163,8 +147,6 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.
 https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8
 #EXTINF:-1 tvg-id="AnimeVisionClassics.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Anime Vision Classics
 https://d82pyvmcw2kdc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-swfivzrzwamaq/live/fast-channel-animevisionclassics-efc8dc6d/fast-channel-animevisionclassics-efc8dc6d.m3u8
-#EXTINF:-1 tvg-id="Boing.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Boing
-http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
 #EXTINF:-1 tvg-id="Clan.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Clan
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-id="ClanInternacional.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Clan Internacional
@@ -173,8 +155,6 @@ http://168.228.44.241:9999/play/a04j/index.m3u8
 https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
 #EXTINF:-1 tvg-id="LogosTVKids.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Logos TV Kids
 https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.es" tvg-logo="" group-title="Anime / Animaciones",[ES] Nickelodeon HD
-http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="Spain:Pequeradio TV:https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8" tvg-logo="https://graph.facebook.com/Pequeradio/picture?width=200&height=200" group-title="Anime / Animaciones",[ES] Pequeradio TV
 https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
 #EXTINF:-1 tvg-id="Spain:TVG Cativ@s:https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8" tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" group-title="Anime / Animaciones",[ES] TVG Cativ@s
@@ -487,8 +467,6 @@ http://181.78.8.199:8000/play/a0fo/index.m3u8
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="" group-title="Noticias",[VE] Telesur English
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericaSports.ar" tvg-logo="" group-title="Deportes",[AR] America Sports
-http://200.50.155.180:8010/play/a0h0d/index.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar" tvg-logo="" group-title="Deportes",[AR] Canal Showsport
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="" group-title="Deportes",[AR] ESPN Premium HD
@@ -832,6 +810,8 @@ https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 http://186.148.196.100:8000/play/a01s
 #EXTINF:-1 tvg-id="TelehitMusica.mx" tvg-logo="" group-title="Música",[MX] Telehit Musica
 http://190.61.55.34:2401/play/a06t/index.m3u8
+#EXTINF:-1 tvg-id="Teleritmo.mx" tvg-logo="" group-title="Música",[MX] Teleritmo
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-id="VisionTelevision.mx" tvg-logo="" group-title="Música",[MX] Visión Televisión
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 #EXTINF:-1 tvg-id="MegaBox.ni" tvg-logo="" group-title="Música",[NI] MegaBox
@@ -1066,8 +1046,8 @@ https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
 https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
 #EXTINF:-1 tvg-id="Spain:Hamaika TV:https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8" tvg-logo="https://graph.facebook.com/HamaikaTb/picture?width=200&height=200" group-title="Documentales",[ES] Hamaika TV
 https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Historia.es" tvg-logo="" group-title="Documentales",[ES] Historia HD
-http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
+#EXTINF:-1 tvg-id="Historia.es" tvg-logo="" group-title="Documentales",[ES] Historia
+https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 #EXTINF:-1 tvg-id="HistoriaYVida.es" tvg-logo="" group-title="Documentales",[ES] Historia y Vida
 https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
 #EXTINF:-1 tvg-id="LoveThePlanet.es" tvg-logo="" group-title="Documentales",[ES] Love the Planet
@@ -1090,6 +1070,8 @@ https://5e85d90130e77.streamlock.net/6052/6052/playlist.m3u8
 https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8
 #EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx" tvg-logo="" group-title="Documentales",[MX] Canal 15 ILCE Summa Sabres
 https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalOnce.mx" tvg-logo="" group-title="Documentales",[MX] Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="Capital21.mx" tvg-logo="" group-title="Documentales",[MX] Capital 21
 https://video.cdmx.gob.mx/redes/stream.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-logo="" group-title="Documentales",[MX] Discovery Home & Health Latin America South
@@ -1204,8 +1186,6 @@ https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8
 https://v1.tustreaming.cl/melinkana/index.m3u8
 #EXTINF:-1 tvg-id="LaNuestra.cl" tvg-logo="" group-title="Entretenimiento",[CL] La Nuestra
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="" group-title="Entretenimiento",[CL] Mega
-http://186.33.57.100:8000/play/a1h4/index.m3u8
 #EXTINF:-1 tvg-id="NadaEsImposibleTV.cl" tvg-logo="" group-title="Entretenimiento",[CL] Nada Es Imposible TV
 https://vdochile.com:3194/live/mvqutymylive.m3u8
 #EXTINF:-1 tvg-id="Wapp.cl" tvg-logo="" group-title="Entretenimiento",[CL] Wapp
@@ -1278,25 +1258,15 @@ https://cloudvideo.servers10.com:8081/8024/index.m3u8
 https://ztnr.rtve.es/ztnr/16656232.m3u8
 #EXTINF:-1 tvg-id="Dejate.TV" tvg-logo="https://graph.facebook.com/DejateDeHistoriasTV/picture?width=200&height=200" group-title="Entretenimiento",[ES] Déjate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
-#EXTINF:-1 tvg-id="Divinity.es" tvg-logo="" group-title="Entretenimiento",[ES] Divinity
-http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.es" tvg-logo="" group-title="Entretenimiento",[ES] DMAX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://90.163.85.113:8093/stream/51/index.m3u8
 #EXTINF:-1 tvg-id="ElMueble.es" tvg-logo="" group-title="Entretenimiento",[ES] El Mueble
 https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
-#EXTINF:-1 tvg-id="Energy.es" tvg-logo="" group-title="Entretenimiento",[ES] Energy
-http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
 #EXTINF:-1 tvg-id="ETB2ON.TV" tvg-logo="https://play-lh.googleusercontent.com/GUW-ipQpsCCLhoJwWarfUDYO_vr3-5rpxhfipNSHAAvlaaWdfBwdUtVVUzs3PPyQzrSBVepKSqPzNAwDHvljII0=w200" group-title="Entretenimiento",[ES] ETB 2 On
 https://cdn1.etbon.eus/etb2on/index.m3u8
-#EXTINF:-1 tvg-id="LaSexta.es" tvg-logo="" group-title="Entretenimiento",[ES] La Sexta
-http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
 #EXTINF:-1 tvg-id="MIXIATV.es" tvg-logo="" group-title="Entretenimiento",[ES] MIXIA TV
 https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
-#EXTINF:-1 tvg-id="Neox.es" tvg-logo="" group-title="Entretenimiento",[ES] Neox
-http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
-#EXTINF:-1 tvg-id="Nova.es" tvg-logo="" group-title="Entretenimiento",[ES] Nova
-http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8
 #EXTINF:-1 tvg-id="ROTVValencia.es" tvg-logo="" group-title="Entretenimiento",[ES] ROTV Valencia
 https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1 tvg-id="Spain:Univers TV:https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8" tvg-logo="https://graph.facebook.com/UniversValenciaDigital/picture?width=200&height=200" group-title="Entretenimiento",[ES] Univers TV
@@ -1333,8 +1303,6 @@ https://cablered.iptvperu.tv:1936/cablered/bitme-srt_new/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-logo="" group-title="Entretenimiento",[MX] Distrito Comedia
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
-#EXTINF:-1 tvg-id="FX.mx" tvg-logo="" group-title="Entretenimiento",[MX] FX
-http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
 #EXTINF:-1 tvg-id="IERTBCSCanal82.mx" tvg-logo="" group-title="Entretenimiento",[MX] IERTBCS Canal 8.2 La Paz
 https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleplaySureste.mx" tvg-logo="" group-title="Entretenimiento",[MX] Teleplay Sureste
@@ -2198,6 +2166,8 @@ https://tv.arkeo.cl:1936/radiolila/radiolila/playlist.m3u8
 https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MargaMargaTV.cl" tvg-logo="" group-title="General",[CL] Marga Marga TV
 https://v1.tustreaming.cl/margamargatv/index.m3u8
+#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="" group-title="General",[CL] Mega
+http://186.33.57.100:8000/play/a1h4/index.m3u8
 #EXTINF:-1 tvg-id="MundosLacustresTV.cl" tvg-logo="" group-title="General",[CL] Mundos Lacustres TV
 https://video.ipstream.cl:3710/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="NinaTV.cl" tvg-logo="" group-title="General",[CL] Nina TV
@@ -2678,16 +2648,12 @@ https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8
 #EXTINF:-1 tvg-id="BCNGospelTV.es" tvg-logo="" group-title="General",[ES] BCN Gospel TV HD
 https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
-#EXTINF:-1 tvg-id="BeMad.es" tvg-logo="" group-title="General",[ES] Be Mad
-http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8
 #EXTINF:-1 tvg-id="BTV.TV" tvg-logo="https://graph.facebook.com/betevecat/picture?width=200&height=200" group-title="General",[ES] betevé
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 #EXTINF:-1 tvg-id="BonDiaTV.es" tvg-logo="" group-title="General",[ES] Bon Dia TV
 https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
 #EXTINF:-1 tvg-id="Spain:Burriana TeVe:https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8" tvg-logo="https://graph.facebook.com/burrianateve/picture?width=200&height=200" group-title="General",[ES] Burriana TeVe
 https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
-#EXTINF:-1 tvg-id="Calle13Universal.es" tvg-logo="" group-title="General",[ES] Calle 13 Universal
-http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8
 #EXTINF:-1 tvg-id="Spain:Canal 1 Mar Menor Torre Pacheco:https://directo.tuwebtv.es/canal1.m3u8" tvg-logo="https://graph.facebook.com/tuwebtv/picture?width=200&height=200" group-title="General",[ES] Canal 1 Mar Menor Torre Pacheco
 https://directo.tuwebtv.es/canal1.m3u8
 #EXTINF:-1 tvg-id="Xarxa_Canal_10_Emporda.TV" tvg-logo="https://graph.facebook.com/canal10emporda/picture?width=200&height=200" group-title="General",[ES] Canal 10 Empordà
@@ -2754,8 +2720,6 @@ https://directo.ccyl.es/Hemiciclo/smil:Hemiciclo.smil/playlist.m3u8
 https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 #EXTINF:-1 tvg-id="CostaNO.TV" tvg-logo="https://graph.facebook.com/Costanoroestetv/picture?width=200&height=200" group-title="General",[ES] Costa Noroeste TV
 https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
-#EXTINF:-1 tvg-id="Cuatro.es" tvg-logo="" group-title="General",[ES] Cuatro
-http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
 #EXTINF:-1 tvg-id="RTVE_Cuentame.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="General",[ES] Cuéntame (RTVE)
 https://ztnr.rtve.es/ztnr/6909843.m3u8
 #EXTINF:-1 tvg-id="Spain:De Laredu Lin TV:https://eu1.servers10.com:8081/8034/index.m3u8" tvg-logo="https://graph.facebook.com/delaredulintv/picture?width=200&height=200" group-title="General",[ES] De Laredu Lin TV
@@ -2768,8 +2732,6 @@ https://streaming.cloud.innovasur.es/mmj2/index.m3u8
 https://streaming.cloud.innovasur.es/mmj/index.m3u8
 #EXTINF:-1 tvg-id="Distrito.TV" tvg-logo="https://graph.facebook.com/2004860103163343/picture?width=200&height=200" group-title="General",[ES] Distrito TV
 https://live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
-#EXTINF:-1 tvg-id="DKISS.es" tvg-logo="" group-title="General",[ES] DKISS
-http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
 #EXTINF:-1 tvg-id="DurangaldekoTelebista.es" tvg-logo="" group-title="General",[ES] Durangaldeko Telebista
 https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8
 #EXTINF:-1 tvg-id="Spain:Durangaldeko TV:https://live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8" tvg-logo="https://yt3.ggpht.com/zxGEbUzyvKwryf1h8V8eFKOOS_Y98GFNorUURfOm3RyF4bERAXS-MLVNDmmC00dLhrOzJ8YTJtw=s200" group-title="General",[ES] Durangaldeko TV
@@ -2935,8 +2897,6 @@ https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 https://cdn-canalextremadura.watchity.net/fast3/master.m3u8
 #EXTINF:-1 tvg-id="Spain:Senado:https://senadolive.akamaized.net/hls/live/2006551/punto1/master.m3u8" tvg-logo="https://pbs.twimg.com/profile_images/2117563720138174464/GG24RqEq_200x200.jpg" group-title="General",[ES] Senado
 https://senadolive.akamaized.net/hls/live/2006551/punto1/master.m3u8
-#EXTINF:-1 tvg-id="Syfy.es" tvg-logo="" group-title="General",[ES] Syfy
-http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8
 #EXTINF:-1 tvg-id="Xarxa_TAC12.TV" tvg-logo="https://graph.facebook.com/tacdotze/picture?width=200&height=200" group-title="General",[ES] TAC 12
 https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Spain:TEF:https://tef.servertv.online:3268/live/teflive.m3u8" tvg-logo="https://graph.facebook.com/TEFTV/picture?width=200&height=200" group-title="General",[ES] TEF
@@ -3045,8 +3005,6 @@ https://ventdelnord.tv:8080/hls/directe.m3u8
 https://streaming.proceso.info:8888/vision6-web/stream.m3u8
 #EXTINF:-1 tvg-id="Xarxa_VOTV.TV" tvg-logo="https://graph.facebook.com/votv.cat/picture?width=200&height=200" group-title="General",[ES] VOTV
 https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.es" tvg-logo="" group-title="General",[ES] Warner TV
-http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
 #EXTINF:-1 tvg-id="Spain:Xaloa Telebista:https://streaming.mediacast.pro/live/xaloa/playlist.m3u8" tvg-logo="https://graph.facebook.com/xaloatb/picture?width=200&height=200" group-title="General",[ES] Xaloa Telebista
 https://streaming.mediacast.pro/live/xaloa/playlist.m3u8
 #EXTINF:-1 tvg-id="Spain:Xunta de Galicia:https://xuntalive.akamaized.net/hls/live/2032287/streamxunta/master.m3u8" tvg-logo="https://graph.facebook.com/xuntadegalicia/picture?width=200&height=200" group-title="General",[ES] Xunta de Galicia
@@ -3219,8 +3177,6 @@ http://45.181.87.106/CANAL5HD/index.m3u8
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 #EXTINF:-1 tvg-id="XEJTDT.mx" tvg-logo="" group-title="General",[MX] Canal 50.1 Juárez (XEJ-TDT)
 https://stream.oursnetworktv.com/latin/juarez50/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalOnce.mx" tvg-logo="" group-title="General",[MX] Canal Once
-https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx" tvg-logo="" group-title="General",[MX] CB TV Michoacan
 https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
 #EXTINF:-1 tvg-id="cops" tvg-logo="http://img.platform.wurl.dev/channel/2312/lg/afdbec/LG-Logo-PNG-100x100_v1.png" group-title="General",[MX] COPS
@@ -3313,8 +3269,6 @@ https://stream.oursnetworktv.com/latin/encoder53/playlist.m3u8
 https://servilive.com:3879/live/telesaltillolive.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-logo="" group-title="General",[MX] TeleFórmula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="Teleritmo.mx" tvg-logo="" group-title="General",[MX] Teleritmo
-https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-id="TlaxcalaTV.mx" tvg-logo="" group-title="General",[MX] Tlaxcala Televisión
 https://vid26.mega00.com:5443/live/streams/qNmc7nulmq8zPYZE1582752735050.m3u8
 #EXTINF:-1 tvg-id="TRCTV.mx" tvg-logo="" group-title="General",[MX] TRC Televisión
@@ -4019,8 +3973,6 @@ https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
 #EXTINF:-1 tvg-id="Primired.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Primired [respaldo 2]
 https://cdn.kift.live/webtv/Primired/index.m3u8
-#EXTINF:-1 tvg-id="StarChannel.cl" tvg-logo="" group-title="Respaldos manuales",[ES] Star Channel [respaldo 2]
-http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
 #EXTINF:-1 tvg-id="MCITelevision.co@SD" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" group-title="Respaldos manuales",[CO] MCI Television (1080p) [respaldo 2]
 https://co.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Respaldos manuales",[AR] Space (1080p) [respaldo 2]
@@ -4401,8 +4353,6 @@ http://181.78.211.244:8005/play/a06z/index.m3u8
 http://181.78.79.131:8000/play/a0sg
 #EXTINF:-1 tvg-id="El33.es" tvg-logo="" group-title="Respaldos manuales",[ES] El 33 Originals [respaldo 2]
 https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8
-#EXTINF:-1 tvg-id="Historia.es" tvg-logo="" group-title="Respaldos manuales",[ES] Historia HD [respaldo 2]
-https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 #EXTINF:-1 tvg-id="AgroTV.pe" tvg-logo="" group-title="Respaldos manuales",[PE] Agro TV [respaldo 2]
 https://play.agenciastreaming.com:8081/agrotv/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="" group-title="Respaldos manuales",[AR] El Gourmet [respaldo 2]
@@ -4433,12 +4383,6 @@ https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 https://tv.cineramatvbo.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Girovisual.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Girovisual [respaldo 2]
 https://panel.tvstream.cl:1936/puekxmssxt/puekxmssxt/playlist.m3u8
-#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Mega [respaldo 2]
-http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Mega [respaldo 3]
-https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="" group-title="Respaldos manuales",[ES] Mega [respaldo 4]
-http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
 #EXTINF:-1 tvg-id="CanalNets.co@SD" tvg-logo="https://i.imgur.com/edaAexc.png" group-title="Respaldos manuales",[CO] Canal Nets (720p) [Not 24/7] [respaldo 2]
 https://video.ejeserver.com/live/nets.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Respaldos manuales",[CO] RCN Mas (1080p) [respaldo 2]
@@ -4611,8 +4555,6 @@ https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NGFederal.ar" tvg-logo="" group-title="Respaldos manuales",[AR] NG Federal [respaldo 2]
 https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Telecinco.ar" tvg-logo="" group-title="Respaldos manuales",[ES] TeleCinco Trelew [respaldo 2]
-http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Telefe Internacional [respaldo 2]
 http://190.108.83.69:8000/play/a08l/index.m3u8
 #EXTINF:-1 tvg-id="Telenord.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Telenord [respaldo 2]
@@ -4746,6 +4688,10 @@ http://45.70.201.81:8000/play/a019/index.m3u8
 https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-id="LaRed.cl" tvg-logo="" group-title="Respaldos manuales",[CL] La Red [respaldo 3]
 https://alba-cl-lared-lared.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Mega [respaldo 2]
+http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Mega [respaldo 3]
+https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PuconTV.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Pucon TV [respaldo 2]
 https://pantera1-100gb-cl-movistar.dps.live/pucontv/pucontv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaTV.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Radio America TV [respaldo 2]
