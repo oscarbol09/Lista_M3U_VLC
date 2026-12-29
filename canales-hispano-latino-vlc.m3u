@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist snapshot from the public catalogs configured in TizenApp.
-# Generated: 2026-12-28T16:46:52.049Z
+# Generated: 2026-12-29T15:05:38.666Z
 # Includes Spanish-speaking countries and Latin America; geo-blocked and unresolved template links are omitted.
 # Main entry per channel comes first. Alternative links are listed under "Respaldos manuales" for manual testing.
 # Attribution: https://github.com/iptv-org/iptv | https://github.com/iptv-org/api | https://github.com/LaQuay/TDTChannels
@@ -53,6 +53,8 @@ https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 tvg-id="AzCinema.mx" tvg-logo="" group-title="Películas",[MX] Az Cinema
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
+#EXTINF:-1 tvg-id="CineMexicano.mx" tvg-logo="" group-title="Películas",[MX] Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx" tvg-logo="" group-title="Películas",[MX] CineLatino
 http://200.115.120.1:8000/play/ca129/index.m3u8
 #EXTINF:-1 tvg-id="ClaroCinema.mx" tvg-logo="" group-title="Películas",[MX] Claro Cinema
@@ -71,6 +73,8 @@ http://45.5.118.152:8000/play/a03p/index.m3u8
 http://200.57.28.141:8540/play/a0ln
 #EXTINF:-1 tvg-id="GoldenPremier2.mx" tvg-logo="" group-title="Películas",[MX] Golden Premier 2
 http://200.57.28.141:8540/play/a0lo
+#EXTINF:-1 tvg-id="MultiPremier.mx" tvg-logo="" group-title="Películas",[MX] MultiPremier
+https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8
 #EXTINF:-1 tvg-id="PopcornCentral.mx" tvg-logo="" group-title="Películas",[MX] Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-id="sony.one.cinema" tvg-logo="http://img.platform.wurl.dev/channel/1003/lg/003d48/LG-Logo-PNG-100x100_v2.png" group-title="Películas",[MX] Sony One Cinema
@@ -1244,8 +1248,6 @@ https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
 https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 #EXTINF:-1 tvg-id="LatacungaTV.ec" tvg-logo="" group-title="Entretenimiento",[EC] Latacunga TV
 https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
-#EXTINF:-1 tvg-id="MagicaTv.ec" tvg-logo="" group-title="Entretenimiento",[EC] Magica Tv
-https://magicatv.4pu.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec" tvg-logo="" group-title="Entretenimiento",[EC] MakroDigital Television
 http://205.235.6.29:8000/play/a0wp/index.m3u8
 #EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec" tvg-logo="" group-title="Entretenimiento",[EC] Radio La Nueva 97.7 FM Tulcan
@@ -2526,16 +2528,10 @@ http://186.33.57.100:8000/play/a19l/index.m3u8
 https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec" tvg-logo="" group-title="General",[EC] Sono Onda TV
 https://live.obslivestream.com/sonoondatv/index.m3u8
-#EXTINF:-1 tvg-id="Sonovision.ec" tvg-logo="" group-title="General",[EC] Sonovision
-https://tv.miasonovision.ec/sonovision/index.m3u8
-#EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-logo="" group-title="General",[EC] Studio + TV
-https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec" tvg-logo="" group-title="General",[EC] TC Television
 http://186.33.57.100:8000/play/a2bd/index.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-logo="" group-title="General",[EC] Teleamazonas
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
-#EXTINF:-1 tvg-id="Telemar.ec" tvg-logo="" group-title="General",[EC] Telemar
-https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-id="Telerama.ec" tvg-logo="" group-title="General",[EC] Telerama
 https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTINF:-1 tvg-id="TVColorCanal36.ec" tvg-logo="" group-title="General",[EC] TV Color Canal 36
@@ -4229,6 +4225,8 @@ http://181.78.211.244:8005/play/a0cc/index.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/telesur.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="" group-title="Respaldos manuales",[VE] Telesur English [respaldo 6]
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
+#EXTINF:-1 tvg-id="Telesur.ve" tvg-logo="" group-title="Respaldos manuales",[VE] Telesur English [respaldo 7]
+https://streaming.onnethn.com/TELESUR/playlist.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="" group-title="Respaldos manuales",[AR] TyC Sports [respaldo 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
@@ -4278,6 +4276,8 @@ http://186.33.57.100:8000/play/a2oo/index.m3u8
 https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8
 #EXTINF:-1 tvg-id="ITVDeportes.mx" tvg-logo="" group-title="Respaldos manuales",[MX] ITV Deportes [respaldo 3]
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3010
+#EXTINF:-1 tvg-id="TUDN.mx" tvg-logo="" group-title="Respaldos manuales",[MX] TUDN [respaldo 2]
+https://streaming.onnethn.com/TUDN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="L1.pe" tvg-logo="" group-title="Respaldos manuales",[PE] L1 [respaldo 2]
 http://186.33.57.100:8000/play/a2hh/index.m3u8
 #EXTINF:-1 tvg-id="L1Max.pe" tvg-logo="" group-title="Respaldos manuales",[PE] L1 Max [respaldo 2]
@@ -4956,20 +4956,12 @@ http://186.33.57.100:8000/play/a19i/index.m3u8
 https://stream.esradioecuador.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="OromarTV.ec" tvg-logo="" group-title="Respaldos manuales",[EC] Oromar TV [respaldo 2]
 https://stream.oromar.tv/hls/camriva/index.m3u8
-#EXTINF:-1 tvg-id="RTS.ec" tvg-logo="" group-title="Respaldos manuales",[EC] RTS [respaldo 2]
-http://157.100.248.242:8080/RTSHD/index.m3u8
-#EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-logo="" group-title="Respaldos manuales",[EC] Studio + TV [respaldo 2]
-https://cloudvideo.servers10.com:8081/8184/index.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec" tvg-logo="" group-title="Respaldos manuales",[EC] TC Television [respaldo 2]
 http://186.33.57.100:8000/play/a2bn/index.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec" tvg-logo="" group-title="Respaldos manuales",[EC] TC Television [respaldo 3]
 http://177.234.218.66:8084/play/a089/index.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-logo="" group-title="Respaldos manuales",[EC] Teleamazonas [respaldo 2]
-http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
-#EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-logo="" group-title="Respaldos manuales",[EC] Teleamazonas [respaldo 3]
 https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/playlist.m3u8
-#EXTINF:-1 tvg-id="TVC.ec" tvg-logo="" group-title="Respaldos manuales",[EC] TVC [respaldo 2]
-http://157.100.248.242:8080/TVCHD/index.m3u8
 #EXTINF:-1 tvg-id="MegavisionCanal19.sv" tvg-logo="" group-title="Respaldos manuales",[SV] Megavision Canal 19 [respaldo 2]
 https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="WOWTV.sv" tvg-logo="" group-title="Respaldos manuales",[SV] WOW TV [respaldo 2]
