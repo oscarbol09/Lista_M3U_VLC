@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist snapshot from the public catalogs configured in TizenApp.
-# Generated: 2026-12-30T14:25:22.755Z
+# Generated: 2026-12-31T14:37:56.815Z
 # Includes Spanish-speaking countries and Latin America; geo-blocked and unresolved template links are omitted.
 # Main entry per channel comes first. Alternative links are listed under "Respaldos manuales" for manual testing.
 # Attribution: https://github.com/iptv-org/iptv | https://github.com/iptv-org/api | https://github.com/LaQuay/TDTChannels
@@ -214,6 +214,8 @@ https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
 #EXTINF:-1 tvg-id="QuanticaTV.ar" tvg-logo="" group-title="Noticias",[AR] Quantica TV
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+#EXTINF:-1 tvg-id="TN.ar" tvg-logo="" group-title="Noticias",[AR] TN
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-id="CEACOMTV.bo" tvg-logo="" group-title="Noticias",[BO] CEACOM TV
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="UMSATVULP.bo" tvg-logo="" group-title="Noticias",[BO] UMSA TVU LP
@@ -2805,9 +2807,11 @@ https://interalmeria.tv/directo/live.m3u8
 https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
 #EXTINF:-1 tvg-id="Spain:iPROtv:https://59ec5453559f0.streamlock.net/iprotv/iprotv/playlist.m3u8" tvg-logo="https://graph.facebook.com/iprotvspain/picture?width=200&height=200" group-title="General",[ES] iPROtv
 https://59ec5453559f0.streamlock.net/iprotv/iprotv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVE_PopUp4.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="General",[ES] José Mota (RTVE)
+https://ztnr.rtve.es/ztnr/16464384.m3u8
 #EXTINF:-1 tvg-id="Spain:Junta de Castilla y León:https://16escalones-live2.flumotion.com/chunks.m3u8" tvg-logo="https://graph.facebook.com/juntadecastillayleon/picture?width=200&height=200" group-title="General",[ES] Junta de Castilla y León
 https://16escalones-live2.flumotion.com/chunks.m3u8
-#EXTINF:-1 tvg-id="Spain:Junta General del Principado de Asturias:https://wmserver.jgpa.es/live/_definst_/livestream2/playlist.m3u8" tvg-logo="https://pbs.twimg.com/profile_images/2030898420681232384/TBZNbHLJ_200x200.jpg" group-title="General",[ES] Junta General del Principado de Asturias
+#EXTINF:-1 tvg-id="Spain:Junta General del Principado de Asturias:https://wmserver.jgpa.es/live/_definst_/livestream2/playlist.m3u8" tvg-logo="https://pbs.twimg.com/profile_images/2134951101023543296/iBKolTF7_200x200.jpg" group-title="General",[ES] Junta General del Principado de Asturias
 https://wmserver.jgpa.es/live/_definst_/livestream2/playlist.m3u8
 #EXTINF:-1 tvg-id="La2.es" tvg-logo="" group-title="General",[ES] La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
@@ -2958,7 +2962,7 @@ https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.
 https://nimble.tuyapro.es/app/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Spain:TV 4 La Vall:https://valldeuxo.gestec-video.com/hls/lavall.m3u8" tvg-logo="https://graph.facebook.com/TV4LaVall/picture?width=200&height=200" group-title="General",[ES] TV 4 La Vall
 https://valldeuxo.gestec-video.com/hls/lavall.m3u8
-#EXTINF:-1 tvg-id="Spain:TV Almassora:https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8" tvg-logo="https://graph.facebook.com/tvalmassora/picture?width=200&height=200" group-title="General",[ES] TV Almassora
+#EXTINF:-1 tvg-id="TVAlmassora.TV" tvg-logo="https://graph.facebook.com/tvalmassora/picture?width=200&height=200" group-title="General",[ES] TV Almassora
 https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 #EXTINF:-1 tvg-id="Spain:TV Aranda:https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12686&live=1" tvg-logo="https://graph.facebook.com/575943555801687/picture?width=200&height=200" group-title="General",[ES] TV Aranda
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12686&live=1
@@ -2986,6 +2990,8 @@ https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8
 https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-logo="" group-title="General",[ES] TVE Internacional America
 http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a
+#EXTINF:-1 tvg-id="TVEInternacionalAsiaOceania.es" tvg-logo="" group-title="General",[ES] TVE Internacional Asia-Oceania
+http://136.158.97.2:6610/001/2/ch00000090990000001112/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq0ljLQuLaqTKdgvofK6hc4ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001275&contentid=ch00000000000000001275&videoid=ch00000090990000001112&recommendtype=0&userid=1405270067404&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=O5OYCFP87ZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-logo="" group-title="General",[ES] TVE Internacional Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGAL.TV" tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" group-title="General",[ES] TVG
@@ -5103,6 +5109,8 @@ https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 https://streamingtvi.gestec-video.com/hls/tvixa1.m3u8
 #EXTINF:-1 tvg-id="Spain:Intercomarcal TV:https://streamingtvi.gestec-video.com/hls/tvixa.m3u8" tvg-logo="https://graph.facebook.com/Intercomarcal.Television/picture?width=200&height=200" group-title="Respaldos manuales",[ES] Intercomarcal TV [respaldo 3]
 https://streamingtvi.gestec-video.com/hls/tvixa3.m3u8
+#EXTINF:-1 tvg-id="RTVE_PopUp4.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="Respaldos manuales",[ES] José Mota (RTVE) [respaldo 2]
+https://rtvelivestream.rtve.es/eventual/gofast/playm4_main.m3u8
 #EXTINF:-1 tvg-id="La2.es" tvg-logo="" group-title="Respaldos manuales",[ES] La 2 [respaldo 2]
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-id="RTVE_Promesa.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="Respaldos manuales",[ES] La Promesa (RTVE) [respaldo 2]
